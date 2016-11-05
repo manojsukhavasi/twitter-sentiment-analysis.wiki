@@ -34,7 +34,9 @@ https://blog.twitter.com/2015/twitter-data-public-health
 
 http://onlinelibrary.wiley.com/doi/10.1111/jcc4.12144/full
 
+https://www.mapbox.com/blog/visualizing-3-billion-tweets/
 
+http://support.gnip.com/articles/filtering-twitter-data-by-location.html
 
 ### Misc
 
